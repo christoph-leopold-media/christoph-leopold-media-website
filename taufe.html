@@ -37,6 +37,7 @@ video,img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-
 <script>
 document.addEventListener('contextmenu',function(e){if(e.target.closest('video,img'))e.preventDefault()});
 document.addEventListener('dragstart',function(e){if(e.target.closest('video,img'))e.preventDefault()});
+document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'||k==='p')){e.preventDefault()}});
 </script>
 </body>
 </html>
