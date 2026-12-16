@@ -15,6 +15,7 @@ a{color:#F4F2EE;text-decoration:none}a:hover{color:#D6BE8E}
 h1{font-family:'Space Grotesk',sans-serif;margin:0}
 p{margin:0}
 @media (max-width: 800px){.reel-grid{grid-template-columns: repeat(2, minmax(0, 1fr)) !important}}
+video,img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 </style>
 </head>
 <body>
@@ -33,24 +34,28 @@ p{margin:0}
 </div>
 <div class="reel-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; align-items: start">
 <figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px">
-<video src="medien/reel1-social-media.mp4" poster="medien/reel1-social-media.jpg" autoplay muted loop playsinline controls aria-label="Reel: Social Media Auftritt" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
+<video src="medien/reel1-social-media.mp4" poster="medien/reel1-social-media.jpg" autoplay muted loop playsinline controls controlslist="nodownload noremoteplayback noplaybackrate" disablepictureinpicture disableremoteplayback draggable="false" aria-label="Reel: Social Media Auftritt" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
 <figcaption style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Social Media Auftritt</span><span style="color: #B8BCC2; font-size: 15px">Reel für den eigenen Auftritt mit KI</span></figcaption>
 </figure>
 <figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px">
-<video src="medien/reel2-envision.mp4" poster="medien/reel2-envision.jpg" autoplay muted loop playsinline controls aria-label="Reel: Envision" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
+<video src="medien/reel2-envision.mp4" poster="medien/reel2-envision.jpg" autoplay muted loop playsinline controls controlslist="nodownload noremoteplayback noplaybackrate" disablepictureinpicture disableremoteplayback draggable="false" aria-label="Reel: Envision" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
 <figcaption style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Envision Design Studio</span><span style="color: #B8BCC2; font-size: 15px">Reel für einen Betrieb</span></figcaption>
 </figure>
 <figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px">
-<video src="medien/reel3-burg-grimmenstein.mp4" poster="medien/reel3-burg-grimmenstein.jpg" autoplay muted loop playsinline controls aria-label="Reel: Drohnenflug Burg Grimmenstein" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
+<video src="medien/reel3-burg-grimmenstein.mp4" poster="medien/reel3-burg-grimmenstein.jpg" autoplay muted loop playsinline controls controlslist="nodownload noremoteplayback noplaybackrate" disablepictureinpicture disableremoteplayback draggable="false" aria-label="Reel: Drohnenflug Burg Grimmenstein" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
 <figcaption style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Burg Grimmenstein</span><span style="color: #B8BCC2; font-size: 15px">Drohnenflug</span></figcaption>
 </figure>
 <figure style="min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 14px">
-<video src="medien/reel4-feuerwehr.mp4" poster="medien/reel4-feuerwehr.jpg" autoplay muted loop playsinline controls aria-label="Reel: Feuerwehr" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
+<video src="medien/reel4-feuerwehr.mp4" poster="medien/reel4-feuerwehr.jpg" autoplay muted loop playsinline controls controlslist="nodownload noremoteplayback noplaybackrate" disablepictureinpicture disableremoteplayback draggable="false" aria-label="Reel: Feuerwehr" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1C1F23; border: 1px solid #2E3237; border-radius: 20px; display: block"></video>
 <figcaption style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Feuerwehr</span><span style="color: #B8BCC2; font-size: 15px">Reel für Vereine &amp; Feuerwehren</span></figcaption>
 </figure>
 </div>
 <a href="index.html" style="align-self: flex-start; background: #D6BE8E; color: #0E0F11; padding: 16px 28px; border-radius: 999px; font-weight: 600">Kostenloses Erstgespräch</a>
 </section>
 </div>
+<script>
+document.addEventListener('contextmenu',function(e){if(e.target.closest('video,img'))e.preventDefault()});
+document.addEventListener('dragstart',function(e){if(e.target.closest('video,img'))e.preventDefault()});
+</script>
 </body>
 </html>

@@ -14,6 +14,7 @@ body{margin:0;background:#0E0F11}
 a{color:#F4F2EE;text-decoration:none}a:hover{color:#D6BE8E}
 h1{font-family:'Space Grotesk',sans-serif;margin:0}
 p{margin:0}
+video,img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
 </style>
 </head>
 <body>
@@ -33,5 +34,9 @@ p{margin:0}
 <img src="medien/hochzeiten.jpg" alt="Fotocollage Hochzeiten" style="width: 100%; height: auto; aspect-ratio: 1600 / 6300; border-radius: 12px; display: block">
 </section>
 </div>
+<script>
+document.addEventListener('contextmenu',function(e){if(e.target.closest('video,img'))e.preventDefault()});
+document.addEventListener('dragstart',function(e){if(e.target.closest('video,img'))e.preventDefault()});
+</script>
 </body>
 </html>
